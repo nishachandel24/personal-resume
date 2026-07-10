@@ -29,7 +29,6 @@ padding:40px;
 box-shadow:0 6px 25px rgba(0,0,0,0.08);
 }
 
-/* Header */
 .header{
 margin-bottom:25px;
 }
@@ -51,7 +50,6 @@ color:#2563eb;
 margin-right:12px;
 }
 
-/* Section */
 .section{
 margin-top:25px;
 }
@@ -70,17 +68,8 @@ line-height:1.6;
 margin-bottom:8px;
 }
 
-/* Skills Grid */
-.skills{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-font-size:14px;
-gap:6px;
-}
-
-/* Project */
 .project{
-margin-bottom:14px;
+margin-bottom:16px;
 }
 
 .project-title{
@@ -101,24 +90,32 @@ font-size:14px;
 }
 
 li{
-margin-bottom:4px;
+margin-bottom:6px;
 }
 
 @media print{
-body{background:white; padding:0;}
-.resume{box-shadow:none;}
+body{
+background:white;
+padding:0;
 }
 
+.resume{
+box-shadow:none;
+}
+}
 </style>
 </head>
 
 <body>
+
 <div class="resume">
 
 <div class="header">
 <h1>Nisha</h1>
+
 <div class="contact">
-nisha070706@gmail.com | +91 8168290917 |
+nisha070706@gmail.com |
++91 8168290917 |
 <a href="https://linkedin.com/in/nisha-chandel-900772346" target="_blank">LinkedIn</a>
 <a href="https://github.com/nishachandel24" target="_blank">GitHub</a>
 </div>
@@ -127,77 +124,140 @@ nisha070706@gmail.com | +91 8168290917 |
 <div class="section">
 <h2>Professional Summary</h2>
 <p>
-Frontend-focused Bachelor of Computer Applications (BCA) student experienced in developing responsive and interactive web applications using React and modern UI frameworks. Skilled in REST API integration, dashboard visualization, and reusable component architecture.
+Frontend-focused Bachelor of Computer Applications (BCA) student with hands-on experience as a Frontend Developer Intern at Shree Pankaj Green Innovation Pvt. Ltd. Skilled in building responsive and interactive web applications using React, JavaScript, HTML, and CSS. Possess foundational knowledge of the MERN stack, REST API integration, and backend development, with a passion for creating scalable and user-friendly applications.
 </p>
 </div>
 
 <div class="section">
 <h2>Education</h2>
-<p><strong>Bachelor of Computer Applications</strong><br>
-Eternal University, Himachal Pradesh | 2024 – 2027</p>
 
-<p><strong>Higher Secondary Education</strong><br>
-Career Academy Sr. Sec. School, Nahan, Himachal Pradesh | 2023 – 2024</p>
+<p>
+<strong>Bachelor of Computer Applications</strong><br>
+Eternal University, Himachal Pradesh | 2024 – 2027
+</p>
+
+<p>
+<strong>Higher Secondary Education</strong><br>
+Career Academy Sr. Sec. School, Nahan, Himachal Pradesh | 2023 – 2024
+</p>
 </div>
 
+<div class="section">
+<h2>Experience</h2>
+
+<div class="project">
+<div class="project-title">Frontend Developer Intern</div>
+
+<p>
+<strong>Shree Pankaj Green Innovation Pvt. Ltd.</strong> |
+3-Month Internship
+</p>
+
+<ul>
+<li>Developed responsive and interactive web applications using React.js, HTML, CSS, and JavaScript.</li>
+
+<li>Built reusable React components to improve maintainability, scalability, and code organization.</li>
+
+<li>Integrated REST APIs to fetch and display dynamic data within frontend applications.</li>
+
+<li>Collaborated with the development team to implement new features and resolve UI-related issues.</li>
+
+<li>Used GitHub for version control and project collaboration.</li>
+</ul>
+
+</div>
+</div>
 
 <div class="section">
 <h2>Projects</h2>
 
-<!-- <div class="project">
-<div class="project-title">FinSight – Banking Analytics Dashboard</div>
-<a href="https://finsight-dashborad.netlify.app/" target="_blank">Live Demo</a>
-<ul>
-<li>Developed financial dashboard displaying transaction insights using interactive charts</li>
-<li>Implemented real-time search and multi-filter transaction analysis</li>
-<li>Designed reusable data visualization components</li>
-</ul>
-</div> -->
-
 <div class="project">
 <div class="project-title">Portfolio Generator Web Application</div>
-<a href="https://portfoliogeneratorpg.netlify.app/" target="_blank">Live Demo</a>
+
+<a href="https://portfoliogeneratorpg.netlify.app/" target="_blank">
+Live Demo
+</a>
+
 <ul>
-<li>Built customizable developer portfolio generator</li>
-<li>Implemented structured form handling with real-time UI preview</li>
+<li>Built a customizable developer portfolio generator using React.</li>
+<li>Implemented structured form handling with real-time portfolio preview.</li>
+<li>Created reusable UI components for improved maintainability.</li>
 </ul>
 </div>
 
 <div class="project">
 <div class="project-title">TaskFlow – Productivity Application</div>
-<a href="https://taskflowto.netlify.app/" target="_blank">Live Demo</a>
+
+<a href="https://taskflowto.netlify.app/" target="_blank">
+Live Demo
+</a>
+
 <ul>
-<li>Developed task creation, update, and deletion features</li>
-<li>Implemented state-driven UI updates</li>
+<li>Developed task creation, update, and deletion functionality.</li>
+<li>Implemented state-driven UI updates for seamless user experience.</li>
+<li>Applied component-based architecture using React.</li>
 </ul>
 </div>
 
 <div class="project">
 <div class="project-title">World Countries Data Explorer</div>
-<a href="https://countriesdata1.netlify.app/" target="_blank">Live Demo</a>
+
+<a href="https://countriesdata1.netlify.app/" target="_blank">
+Live Demo
+</a>
+
 <ul>
-<li>Developed REST API-based country search application</li>
-<li>Implemented dynamic filtering and optimized data display</li>
+<li>Developed a REST API-based country information explorer.</li>
+<li>Implemented search, filtering, and dynamic data rendering.</li>
+<li>Optimized UI for responsive browsing across devices.</li>
 </ul>
 </div>
 
- <div class="section">
-<h2>Technical Skills</h2>
-<p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
-<p><strong>JavaScript:</strong> DOM, ES6, Events, Async/Await, Fetch</p>
-<p><strong>React:</strong> Components, Props, State, Hooks</p>
-<p><strong>Programming:</strong> JavaScript, Python</p>
-<p><strong>Tools:</strong> Git, GitHub, VS Code</p>
-</div>
 </div>
 
+<div class="section">
+<h2>Technical Skills</h2>
+
+<p><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React.js</p>
+
+<p><strong>Backend:</strong> Node.js, Express.js</p>
+
+<p><strong>Database:</strong> MongoDB, Mongoose</p>
+
+<p><strong>MERN Stack:</strong> MongoDB, Express.js, React.js, Node.js</p>
+
+<p><strong>JavaScript:</strong> DOM Manipulation, Fetch API, Async/Await, Events, JSON</p>
+
+<p><strong>Programming:</strong> JavaScript, Python</p>
+
+<p><strong>Tools:</strong>GitHub, VS Code, Postman, npm</p>
+
+</div>
 
 <div class="section">
 <h2>Certifications</h2>
-<p><a href="https://drive.google.com/file/d/1E1MIpl1hRVvsLCRFbkl0j_M_aKxHNkM3/view" target="_blank">AI Fundamentals</a></p>
-<p><a href="https://drive.google.com/file/d/17ULStVIdOEYMQhlKrw3QRR2djnhaKYO2/view" target="_blank">Prompt Engineering for ChatGPT</a></p>
+
+<p>
+<a href="https://drive.google.com/file/d/1W4Mhn33mCmucp7qO1CpXEcBt5ejwSq15/view?usp=sharing" target="_blank">
+Frontend Developer Internship Certificate – Shree Pankaj Green Innovation Pvt. Ltd.
+</a>
+</p>
+
+<p>
+<a href="https://drive.google.com/file/d/1E1MIpl1hRVvsLCRFbkl0j_M_aKxHNkM3/view" target="_blank">
+AI Fundamentals
+</a>
+</p>
+
+<p>
+<a href="https://drive.google.com/file/d/17ULStVIdOEYMQhlKrw3QRR2djnhaKYO2/view" target="_blank">
+Prompt Engineering for ChatGPT
+</a>
+</p>
+
 </div>
 
 </div>
+
 </body>
 </html>
